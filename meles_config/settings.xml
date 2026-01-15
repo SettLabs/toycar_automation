@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<meles>
+  <settings>
+    <maxrawage>14d</maxrawage>
+    <!-- Settings related to the telnet server -->
+    <telnet port="23" title="Meles &#129441;">
+      <textcolor>lightgray</textcolor>
+    </telnet>
+    <taskmanager id="car">tmscripts/hardware.drawio</taskmanager>
+  </settings>
+  <streams>
+    <!-- Defining the various streams that need to be read -->
+    <stream id="stm" type="serial">
+      <eol>cr</eol>
+      <port>ttyS2</port>
+      <serialsettings>38400,8,1,none</serialsettings>
+    </stream>
+  </streams>
+</meles><!--
+77 -> 7
+78 -> 11
+79 -> 18
+80 -> 29
+-->
