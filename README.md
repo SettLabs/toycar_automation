@@ -14,6 +14,6 @@ Side project to test the drawio functionality in meles.
 
 ## Next
 
-- ToF sensor integration for avoidance, auto speed adjustment.
+- Auto speed adjustment.
 - Light sensor to run away from light or stop in the dark
 - ...
