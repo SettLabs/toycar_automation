@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<meles>
+  <path delimiter=";" id="tof">
+      <if start="1;R;">
+        <store group="tof">
+            <int index="2" unit="mm">distance</int>
+        </store>
+      </if>
+  </path>
+</meles>
